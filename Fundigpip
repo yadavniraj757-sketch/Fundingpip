@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FundingPip</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0a0f2c;
+    color: white;
+}
+
+header {
+    background: #10163a;
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: 32px;
+}
+
+.btn {
+    background: #00c3ff;
+    padding: 12px 20px;
+    border: none;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.plans {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    background: #10163a;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #10163a;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+FundingPip
+</header>
+
+<section class="hero">
+<h1>Get Funded Up To $100,000</h1>
+<p>Trade Forex with our Prop Firm</p>
+<button class="btn">Start Challenge</button>
+</section>
+
+<section class="plans">
+
+<div class="card">
+<h2>$10K Account</h2>
+<p>Fee: $99</p>
+<p>Profit Target: 10%</p>
+<button class="btn">Buy Now</button>
+</div>
+
+<div class="card">
+<h2>$25K Account</h2>
+<p>Fee: $199</p>
+<p>Profit Target: 10%</p>
+<button class="btn">Buy Now</button>
+</div>
+
+<div class="card">
+<h2>$50K Account</h2>
+<p>Fee: $299</p>
+<p>Profit Target: 10%</p>
+<button class="btn">Buy Now</button>
+</div>
+
+</section>
+
+<section class="hero">
+<h2>Trade on MT4 / MT5</h2>
+<p>Fast execution & low spreads</p>
+</section>
+
+<section class="hero">
+<h2>Contact Us</h2>
+<p>WhatsApp: +91 9876543210</p>
+<p>Crypto Accepted</p>
+</section>
+
+<div class="footer">
+© 2026 FundingPip. All Rights Reserved
+</div>
+
+</body>
+</html>
